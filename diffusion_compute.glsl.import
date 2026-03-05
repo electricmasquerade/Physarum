@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://cxslpp6jejw5k"
+path="res://.godot/imported/diffusion_compute.glsl-4d6cd3925de68bbe7188923d9f38940e.res"
+
+[deps]
+
+source_file="res://diffusion_compute.glsl"
+dest_files=["res://.godot/imported/diffusion_compute.glsl-4d6cd3925de68bbe7188923d9f38940e.res"]
+
+[params]
+

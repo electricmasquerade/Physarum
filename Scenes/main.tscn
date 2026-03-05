@@ -1,3 +1,15 @@
 [gd_scene format=3 uid="uid://155xx7s6y6ta"]
 
+[ext_resource type="Script" uid="uid://d43qi1xnb8dh" path="res://Scripts/main.gd" id="1_bo1nx"]
+
 [node name="Main" type="Node2D" unique_id=1969736519]
+script = ExtResource("1_bo1nx")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=100187545]
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer" unique_id=99938613]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
